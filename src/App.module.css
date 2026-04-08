@@ -1,0 +1,23 @@
+.button {
+  display: block;
+  padding: 30px;
+  line-height: 1;
+  font-size: 50px;
+  background-color: #5873c0;
+  outline: none;
+  border: none;
+  margin: 0 auto;
+  margin-top: 20px;
+  color: #142e6b;
+}
+
+.button:hover {
+  color: #142e6b;
+  background-color: #ffffff;
+}
+
+.winner {
+  font-size: 100px;
+  color: #ffffff;
+  text-align: center;
+}
